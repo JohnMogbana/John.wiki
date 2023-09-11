@@ -17,8 +17,8 @@
 [johnmogbana9@gmail.com](mailto:johnmogbana9@gmail.com)
 
 <div align="left">
-             <a href="https://www.youtube.com/watch?v=c6r-yzyi9Ln9CyT3">
-                        <img src="https://img.youtube.com/vi/c6r-yzyi9Ln9CyT3/o.jpg"style"width:100%;">
+             <a href="https://www.youtube.com/watch?v=zW6MwxYx1gi0Hc24">
+                        <img src="https://img.youtube.com/vi/zW6MwxYx1gi0Hc24/o.jpg"style"width:100%;">
              </a>
 </div>
 
